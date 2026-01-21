@@ -1,0 +1,35 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.haut1{
+    display: flex;
+    justify-content: center;
+    font-size: 100px;
+}
+.haut2{
+    display: flex;
+    justify-content: center;
+    font-size: 30px;
+}
+.haut3{
+    display: flex;
+    justify-content: space-between;
+}
+.haut5{
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    list-style-type: none;
+}
+.haut4{
+    list-style-type: none;
+    display: flex;
+    justify-content: space-between;
+    margin-inline: 20px;
+    
+}
+
+
+
+
