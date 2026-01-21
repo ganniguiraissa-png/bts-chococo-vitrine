@@ -6,15 +6,21 @@
     display: flex;
     justify-content: center;
     font-size: 100px;
+    background-color: burlywood;
+}
+li{
+    margin-left: 20px;
 }
 .haut2{
     display: flex;
     justify-content: center;
     font-size: 30px;
+    background-color: burlywood;
 }
 .haut3{
     display: flex;
     justify-content: space-between;
+    background-color: burlywood;
 }
 .haut5{
     display: flex;
@@ -29,7 +35,28 @@
     margin-inline: 20px;
     
 }
+.body{
+    list-style-type: none;
+    font-size: 20px;
+    display: flex;
+    justify-content: space-between;
+    margin: 1cm;
+}
+.body1{
+    list-style-type: none;
+    font-size: 20px;
+    display: flex;
+    justify-content: space-between;
+    margin: 1cm;
+}
+.photo{
+    display: flex;
+    justify-content: space-around;
 
+}
+.body2{
+    margin:2cm;
+}
 
 
 
