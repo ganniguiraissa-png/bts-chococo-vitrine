@@ -58,5 +58,24 @@ li{
     margin:2cm;
 }
 
-
-
+.pat{
+    list-style-type: none;
+    display: flex;
+    justify-content: space-between;
+}
+.pat1{
+  list-style-type: none;
+    display: flex;
+    justify-content: space-between;
+padding-top: 2cm;
+} 
+.P{
+    background-color: burlywood;
+    padding: 1cm;
+}
+.pat2{
+   list-style-type: none;
+    display: flex;
+    justify-content: space-between;
+padding-top: 2cm; 
+}
