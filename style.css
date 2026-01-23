@@ -184,8 +184,7 @@ li{
 }
 .haut5{
     display: flex;
-    color: black;
-    text-decoration: none;
+    
     justify-content: space-around;
     align-items: flex-start;
     list-style-type: none;
@@ -288,4 +287,8 @@ padding-top: 2cm;
     display: flex;
     justify-content: space-between;
 padding-top: 2cm; 
+}
+.top{
+   color: black;
+    text-decoration: none; 
 }
