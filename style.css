@@ -1,0 +1,159 @@
+ 
+ * {
+    box-sizing: border-box;
+ }
+ .body  {
+    background-color: burlywood;
+    font-size: 20px;
+    font-family: sans-serif;
+    line-height: 1.8;
+    margin: 0;
+}
+.body1 {
+    background-image: url("image/imageback.jpg");
+    font-size: 20px;
+    font-family: sans-serif;
+    line-height: 1.8;
+    margin: 0;
+}
+.head {
+    display: flex;
+    
+}
+.navc1{
+    display: flex;
+    justify-content: space-around;
+    font-style: oblique;
+    
+    
+}
+
+a{
+    margin-left: 50px;
+}
+.h1body {
+    font-style:  normal;
+    color: rgb(125, 5, 5)
+}
+
+.lien {
+    text-decoration: none;
+    color: blanchedalmond;
+}
+.nav1 {
+    display: flex;
+    justify-content: flex-end;
+    font-style: oblique;
+    margin-left: 300px;
+}
+     .navc1  :hover {
+        color: chartreuse;
+
+     }
+    .nav1 :hover {
+        color: chartreuse;
+    }
+.nav2 {
+    display: flex;
+    padding: 10px;
+    margin: 10px;
+}
+.nav3 {
+    display: flex; 
+    flex-direction: row-reverse;
+    padding: 10px;
+    margin: 10px;
+}
+.nav4 {
+    display: flex;
+    justify-content: space-between;
+    margin: 10px;
+    padding: 10px;
+}
+.nav5 {display: flex;
+    flex-direction: row-reverse; 
+    margin: 10px;
+    padding: 10px;
+}
+.img1 {
+    width: 400px;
+    height: 300px;
+    margin-top: 65px;
+}
+.img2 {
+    width: 400px;
+    height: 300px;
+    margin-top: 65px;
+}
+.img3 {width: 400px;
+    height: 300px;
+    margin-top: 65px;
+
+}
+.img4 {
+    width: 400px;
+    height: 300px;
+    margin-top: 65px;
+}
+.part1 {
+    margin: 20px;
+}
+.part2 {
+    margin: 20px;
+}
+.part3 {
+    margin: 20px;
+}
+.part4 {
+    margin: 20px;
+}
+.p1 {
+    margin: 30px;
+    font-family: fantasy;
+    color: rgb(57, 57, 48)
+}
+.p2 {
+    margin: 30px;
+    font-family: fantasy;
+    color: rgb(72, 65, 65);
+}
+.p3 {
+    margin: 30px;
+    font-family: fantasy;
+    color: rgb(58, 56, 56);
+}
+.p4 {
+    margin: 30px;
+    font-family: fantasy;
+    color: rgb(81, 78, 78);
+}
+.form {
+    margin: 15px;
+    
+}
+address {
+    color: rgb(227, 12, 12)
+}
+.div1 {
+    color: rgb(216, 228, 239);
+}
+.h2p1 {
+    margin-left: 25px;
+    color: rgb(107, 16, 16);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.h2p2 {
+    margin-left: 25px;
+    color: rgb(99, 27, 27);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.h2p3 {
+    margin-left: 25px;
+    color: rgb(71, 14, 14);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.h2p4 {
+    margin-left: 25px;
+    color: rgb(52, 12, 12);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
