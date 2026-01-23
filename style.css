@@ -1,15 +1,18 @@
+
  
  * {
     box-sizing: border-box;
+    margin: 0;
+    padding: 0;
  }
- .body  {
+ .bodybody  {
     background-color: burlywood;
     font-size: 20px;
     font-family: sans-serif;
     line-height: 1.8;
     margin: 0;
 }
-.body1 {
+.bodybody1 {
     background-image: url("image/imageback.jpg");
     font-size: 20px;
     font-family: sans-serif;
@@ -156,4 +159,133 @@ address {
     margin-left: 25px;
     color: rgb(52, 12, 12);
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+
+.haut1{
+    display: flex;
+    justify-content: center;
+    font-size: 100px;
+    background-color: burlywood;
+}
+li{
+    margin-left: 20px;
+}
+.haut2{
+    display: flex;
+    justify-content: center;
+    font-size: 30px;
+    background-color: burlywood;
+}
+.haut3{
+    display: flex;
+    justify-content: space-between;
+    background-color: burlywood;
+}
+.haut5{
+    display: flex;
+    color: black;
+    text-decoration: none;
+    justify-content: space-around;
+    align-items: flex-start;
+    list-style-type: none;
+}
+.haut4{
+    list-style-type: none;
+    display: flex;
+    justify-content: space-between;
+    margin-inline: 20px;
+    
+}
+.body{
+    list-style-type: none;
+    font-size: 20px;
+    display: flex;
+    justify-content: space-between;
+    margin: 1cm;
+}
+.body1{
+    list-style-type: none;
+    font-size: 20px;
+    display: flex;
+    justify-content: space-between;
+    margin: 1cm;
+}
+.photo{
+    display: flex;
+    justify-content: space-around;
+
+}
+.body2{
+    margin:2cm;
+}
+
+.pat{
+    list-style-type: none;
+    display: flex;
+    justify-content: space-between;
+}
+.pat1{
+  list-style-type: none;
+    display: flex;
+    justify-content: space-between;
+padding-top: 2cm;
+} 
+.P{
+    background-color: burlywood;
+    padding: 1cm;
+}
+.pat2{
+   list-style-type: none;
+    display: flex;
+    justify-content: space-between;
+padding-top: 2cm; 
+}
+.titre{
+    text-decoration: none;
+    color: burlywood;
+}
+
+.choc{
+    list-style-type: none;
+    display: flex;
+    justify-content: space-between;
+}
+.choc1{
+  list-style-type: none;
+    display: flex;
+    justify-content: space-between;
+padding-top: 2cm;
+} 
+.C{
+    background-color: burlywood;
+    padding: 1cm;
+}
+.choc2{
+   list-style-type: none;
+    display: flex;
+    justify-content: space-between;
+padding-top: 2cm; 
+}
+
+.gla{
+    list-style-type: none;
+    display: flex;
+    justify-content: space-between;
+}
+.gla1{
+  list-style-type: none;
+    display: flex;
+    justify-content: space-between;
+padding-top: 2cm;
+} 
+.G{
+    background-color: burlywood;
+    padding: 1cm;
+}
+.gla2{
+   list-style-type: none;
+    display: flex;
+    justify-content: space-between;
+padding-top: 2cm; 
 }
