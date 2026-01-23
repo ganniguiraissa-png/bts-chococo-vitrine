@@ -79,3 +79,29 @@ padding-top: 2cm;
     justify-content: space-between;
 padding-top: 2cm; 
 }
+.titre{
+    text-decoration: none;
+    color: burlywood;
+}
+
+.choc{
+    list-style-type: none;
+    display: flex;
+    justify-content: space-between;
+}
+.choc1{
+  list-style-type: none;
+    display: flex;
+    justify-content: space-between;
+padding-top: 2cm;
+} 
+.C{
+    background-color: burlywood;
+    padding: 1cm;
+}
+.choc2{
+   list-style-type: none;
+    display: flex;
+    justify-content: space-between;
+padding-top: 2cm; 
+}
